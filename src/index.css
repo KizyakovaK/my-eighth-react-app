@@ -200,3 +200,36 @@ body {
     border-radius: 4px;
     outline: none;
 }
+
+
+/* Стили для кнопки очистки */
+
+.btn-clear {
+    background: none;
+    border: none;
+    color: var(--danger);
+    /* Красный цвет, когда активна */
+    font-size: 0.95rem;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: all 0.2s;
+    font-weight: 600;
+}
+
+
+/* Эффект при наведении (только если кнопка активна) */
+
+.btn-clear:hover:not(:disabled) {
+    background-color: #fee2e2;
+    /* Светло-красный фон */
+}
+
+
+/* Состояние, когда удалять нечего (серый цвет) */
+
+.btn-clear:disabled {
+    color: #d1d5db;
+    cursor: not-allowed;
+    opacity: 0.7;
+}

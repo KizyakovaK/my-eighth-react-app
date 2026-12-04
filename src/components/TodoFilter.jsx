@@ -21,15 +21,15 @@ export const TodoFilter = ({ filter, setFilter, clearCompleted, hasCompleted }) 
       >
         Выполненные
       </button>
-      {hasCompleted && (
-        <button 
-          className="filter-btn" 
-          onClick={clearCompleted}
-          style={{ color: '#ef4444', marginLeft: 'auto' }}
-        >
-          Очистить выполненные
-        </button>
-      )}
+      
+      <button 
+        className="btn-clear" 
+        onClick={clearCompleted}
+        disabled={!hasCompleted}
+        style={{ marginLeft: 'auto' }}
+      >
+        Очистить выполненные
+      </button>
     </div>
   );
 };
